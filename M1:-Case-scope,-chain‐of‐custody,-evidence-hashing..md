@@ -1,4 +1,4 @@
-Issue: IDS-2 – Configure network interface(s) to see mirrored/tapped lab traffic 
+## Issue: IDS-2 – Configure network interface(s) to see mirrored/tapped lab traffic 
 
 Summary 
 Configure Security Onion sensor to monitor a dedicated lab network and verify it can see traffic from a test VM. 
@@ -32,7 +32,7 @@ Acceptance criteria
 Test host on the same lab network can generate traffic that appears on bond0 in tcpdump. 
 
 
-Issue: IDS-3 – Verify packet capture with a simple test and confirm packets appear in SO 
+## Issue: IDS-3 – Verify packet capture with a simple test and confirm packets appear in SO 
 
 Summary 
 Generate simple test traffic in the lab and verify it is captured and processed by Security Onion (Zeek + Suricata). 
