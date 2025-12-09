@@ -1,35 +1,33 @@
 ## Issue: IDS-1 – Deploy Security Onion and confirm SOC access
 
-Summary
-Stand up a Security Onion VM in VMware, complete initial setup, and verify that the SOC web interface is reachable from the management network.
+Summary Configure a Security Onion VM in VMware, complete initial setup, and verify SOC is reachable from the management network.
 
 Work performed
 
-Downloaded the appropriate Security Onion ISO and created a new VMware VM (configured with at least two NICs: one for management, one reserved for future sensor traffic).
+Downloaded the Security Onion ISO and created a new VMware VM with at least two NICs (one for management, one reserved for future sensor traffic).
 
-Configured the management NIC for NAT/Bridged networking so it could reach the internet for updates and be reachable from the host/Kali VM.
+Configured the management NIC for NAT/Bridged networking so it could reach the internet and be accessible from the host/Kali VM.
 
-Booted the VM from the ISO and ran through the Security Onion setup wizard:
+Booted from the ISO and ran through the Security Onion setup wizard:
+- Selected the appropriate standalone/sensor deployment for the lab.
+- Set a static management IP, subnet mask, gateway, and DNS.
+- Assigned a hostname and created the initial admin user.
 
-Selected standalone/sensor deployment as required by the lab.
+Allowed access to the SOC web interface from the management workstation (via so-allow or SOC firewall configuration).
 
-Assigned a static management IP, subnet mask, gateway, and DNS.
+From Kali/host browser, navigated to https://<SO-management-IP> and confirmed the SOC login page loaded.
 
-Set the hostname and created the initial admin account.
+Logged in with the admin account and verified the main Security Onion dashboard showed system status without errors.
 
-Allowed web access to SOC from the management workstation using the built-in tools (e.g., so-allow or SOC configuration).
-
-From the host or Kali, browsed to https://<SO-management-IP> and verified the SOC login page loaded successfully.
-
-Logged in with the admin account and confirmed the main Security Onion dashboard loaded with system status widgets.
 
 Acceptance criteria
 
-Security Onion VM powers on cleanly with a documented management IP address.
+Security Onion VM boots successfully with a documented static management IP.
 
-SOC web interface is reachable from the management workstation via HTTPS.
+SOC web interface is reachable from the management workstation over HTTPS.
 
-Admin user can log in and see the main Security Onion dashboard without errors.
+Admin user can log in and view the main Security Onion dashboard without errors.
+
 ## Issue: IDS-2 – Configure network interface(s) to see mirrored/tapped lab traffic 
 
 Summary 
