@@ -1,6 +1,7 @@
 ## Issue: IDS-1 – Create Security Onion VM/host with required OS, RAM, and disk 
 
 Summary
+
 Create a Security Onion VM/host in VMware with the required resources, complete the installer, and ensure the system is ready to act as an IDS sensor. 
 
 Work performed 
