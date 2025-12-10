@@ -11,9 +11,9 @@ Work Performed
 
     Identified uncertainties or gaps that require further inquiry.
 
-Developed a list of primary investigative questions needed to perform effective analysis (eg, “What systems were accessed?”, “What data was exfiltrated?”, “What malware or tools were used?”).
+    Developed a list of primary investigative questions needed to perform effective analysis (eg, “What systems were accessed?”, “What data was exfiltrated?”, “What malware or tools were used?”).
 
-Documented the questions in the repo/Wiki for reference throughout the investigation.
+    Documented the questions in the repo/Wiki for reference throughout the investigation.
 
 Acceptance Criteria
 
