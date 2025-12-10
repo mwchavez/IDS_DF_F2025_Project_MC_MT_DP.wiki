@@ -17,11 +17,11 @@ Work Performed
 
 Acceptance Criteria
 
-A clearly documented list of investigative questions is created and accessible in the repo/Wiki.
+    A clearly documented list of investigative questions is created and accessible in the repo/Wiki.
 
-Questions reflect the critical forensic objectives for the case.
+    Questions reflect the critical forensic objectives for the case.
 
-Questions align with the information provided in the case brief and support building the investigation scope.
+    Questions align with the information provided in the case brief and support building the investigation scope.
 
 ## DF | Issue 2 – Identify All Provided Evidence Sources / Mark Which Are In Scope
 Summary
@@ -30,23 +30,23 @@ Catalog all evidence sources provided for the forensic case (disk images, memory
 
 Work Performed
 
-Reviewed all files provided in the evidence package.
+    Reviewed all files provided in the evidence package.
 
-Categorized each piece of evidence by type (eg, E01 disk image, .pcap capture, Windows event logs).
+    Categorized each piece of evidence by type (eg, E01 disk image, .pcap capture, Windows event logs).
 
-Evaluated relevance based on the case brief and investigative questions.
+    Evaluated relevance based on the case brief and investigative questions.
 
-Marked each source as in scope or out of scope .
+    Marked each source as in scope or out of scope .
 
-Documented the evidence inventory in the repo/Wiki for traceability.
+    Documented the evidence inventory in the repo/Wiki for traceability.
 
 Acceptance Criteria
 
-A complete evidence inventory is documented.
+    A complete evidence inventory is documented.
 
-Each evidence source is labeled with type, filename, and scope status.
+    Each evidence source is labeled with type, filename, and scope status.
 
-All scope decisions align logically with the case requirements and investigative goals.
+    All scope decisions align logically with the case requirements and investigative goals.
 
 ## DF | Issue 3 – Draft a Scope Statement
 Summary
@@ -55,23 +55,23 @@ Develop a formal scope statement that defines what the investigation will cover,
 
 Work Performed
 
-Reviewed investigative questions and evidence-in-scope list.
+    Reviewed investigative questions and evidence-in-scope list.
 
-Identified boundaries and constraints (eg, systems not included, timeframe limitations, analysis depth).
+    Identified boundaries and constraints (eg, systems not included, timeframe limitations, analysis depth).
 
-Drafted a clear scope statement that outlines objectives, deliverables, responsibilities, and assumptions.
+    Drafted a clear scope statement that outlines objectives, deliverables, responsibilities, and assumptions.
 
-Ensured the statement aligns with standard digital forensics methodology.
+    Ensured the statement aligns with standard digital forensics methodology.
 
-Published the scope statement in the repo/Wiki.
+    Published the scope statement in the repo/Wiki.
 
 Acceptance Criteria
 
-A finalized scope statement is documented and clearly defines investigation boundaries.
+    A finalized scope statement is documented and clearly defines investigation boundaries.
 
-Statement aligns with evidence availability, case brief, and investigative questions.
+    Statement aligns with evidence availability, case brief, and investigative questions.
 
-Provides sufficient clarity for all team members to follow.
+    Provides sufficient clarity for all team members to follow.
 
 ## DF | Issue 4 – Create a Chain-of-Custody Template
 Summary
@@ -80,21 +80,21 @@ Create a reusable chain-of-custody (CoC) form to document the handling, transfer
 
 Work Performed
 
-Reviewed standard digital forensic CoC requirements.
+    Reviewed standard digital forensic CoC requirements.
 
-Designed a template including fields such as evidence ID, description, acquisition details, handler information, transfer timestamps, and storage location.
+    Designed a template including fields such as evidence ID, description, acquisition details, handler information, transfer timestamps, and storage location.
 
-Ensured the template supports both physical and digital evidence.
+    Ensured the template supports both physical and digital evidence.
 
-Formatted the template into a clean Markdown or PDF for repo/Wiki use.
+    Formatted the template into a clean Markdown or PDF for repo/Wiki use.
 
 Acceptance Criteria
 
-A complete chain-of-custody template is created and stored in the repo/Wiki.
+    A complete chain-of-custody template is created and stored in the repo/Wiki.
 
-Template includes all necessary documentation fields for legal and procedural compliance.
+    Template includes all necessary documentation fields for legal and procedural compliance.
 
-Format is clear, readable, and ready for immediate use in the investigation.
+    Format is clear, readable, and ready for immediate use in the investigation.
 
 ## DF | Issue 5 – Organize the Documents and Put Them in an Organized Manner
 Summary
@@ -103,25 +103,25 @@ Create an organized and navigable structure for all case documentation, evidence
 
 Work Performed
 
-Reviewed all existing case files, documentation, and outputs.
+    Reviewed all existing case files, documentation, and outputs.
 
-Created a folder structure appropriate for digital forensics work (eg, /Evidence, /Analysis, /Reports, /Templates).
+    Created a folder structure appropriate for digital forensics work (eg, /Evidence, /Analysis, /Reports, /Templates).
 
-Renamed inconsistent files and applied standard naming conventions.
+    Renamed inconsistent files and applied standard naming conventions.
 
-Updated the Wiki to reflect location/path of important documents.
+    Updated the Wiki to reflect location/path of important documents.
 
-Ensured sensitive evidence is stored separately or with appropriate designation.
+    Ensured sensitive evidence is stored separately or with appropriate designation.
 
 Acceptance Criteria
 
-All project documents are organized in a consistent folder structure.
+    All project documents are organized in a consistent folder structure.
 
-Files are named appropriately and are easy to locate.
+    Files are named appropriately and are easy to locate.
 
-Wiki or README includes a file-structure overview.
+    Wiki or README includes a file-structure overview.
 
-No duplicate or misplaced documentation remains.
+    No duplicate or misplaced documentation remains.
 
 ## DF | Issue 6 – Find the Malware Packet We Want to Use
 Summary
@@ -130,23 +130,23 @@ Identify and confirm the correct malware-related packet capture (PCAP) or eviden
 
 Work Performed
 
-Reviewed all network-related evidence provided (PCAP files, IDS alerts, captured logs).
+    Reviewed all network-related evidence provided (PCAP files, IDS alerts, captured logs).
 
-Matched filenames and timestamps to events described in the case brief.
+    Matched filenames and timestamps to events described in the case brief.
 
-Verified which PCAP contains the relevant malware traffic.
+    Verified which PCAP contains the relevant malware traffic.
 
-Recorded file hash and metadata for evidence integrity.
+    Recorded file hash and metadata for evidence integrity.
 
-Documented the selected malware packet source in the repo/Wiki.
+    Documented the selected malware packet source in the repo/Wiki.
 
 Acceptance Criteria
 
-Correct malware PCAP or data source is identified and validated.
+    Correct malware PCAP or data source is identified and validated.
 
-All relevant metadata (size, hash, timestamp) is documented.
+    All relevant metadata (size, hash, timestamp) is documented.
 
-The chosen file aligns with the forensic objectives and case timeline.
+    The chosen file aligns with the forensic objectives and case timeline.
 
 ## DF | Issue 7 – Gather Proper Documentation Regarding Incident Scope
 Summary
@@ -155,20 +155,20 @@ Collect all documentation required to support the stated incident scope, includi
 
 Work Performed
 
-Reviewed the scope statement and identified necessary supporting documentation.
+    Reviewed the scope statement and identified necessary supporting documentation.
 
-Gathered references such as incident reports, timelines, system inventories, network maps, and logs.
+    Gathered references such as incident reports, timelines, system inventories, network maps, and logs.
 
-Ensured documentation aligns with and supports the scope of the investigation.
+    Ensured documentation aligns with and supports the scope of the investigation.
 
-Organized documents into the proper repository structure.
+    Organized documents into the proper repository structure.
 
-Updated Wiki pages and linked all relevant files.
+    Updated Wiki pages and linked all relevant files.
 
 Acceptance Criteria
 
-All documentation relevant to the investigation scope is gathered and stored.
+    All documentation relevant to the investigation scope is gathered and stored.
 
-Documentation is traceable and supports the scope statement.
+    Documentation is traceable and supports the scope statement.
 
-No missing materials that would prevent analysts from proceeding to analysis.
+    No missing materials that would prevent analysts from proceeding to analysis.
