@@ -5,11 +5,11 @@ Review the case brief provided by the instructor to understand the incident back
 
 Work Performed
 
-Read the full case brief and noted key events, timeline details, and suspected activities.
+    Read the full case brief and noted key events, timeline details, and suspected activities.
 
-Extracted relevant people, systems, and data sources mentioned in the case.
+    Extracted relevant people, systems, and data sources mentioned in the case.
 
-Identified uncertainties or gaps that require further inquiry.
+    Identified uncertainties or gaps that require further inquiry.
 
 Developed a list of primary investigative questions needed to perform effective analysis (eg, “What systems were accessed?”, “What data was exfiltrated?”, “What malware or tools were used?”).
 
