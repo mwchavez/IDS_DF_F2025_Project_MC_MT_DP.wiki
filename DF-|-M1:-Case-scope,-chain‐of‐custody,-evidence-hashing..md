@@ -1,4 +1,4 @@
-DF | Issue 1 – Read the Case Brief and List Primary Investigative Questions
+## DF | Issue 1 – Read the Case Brief and List Primary Investigative Questions
 Summary
 
 Review the case brief provided by the instructor to understand the incident background, entities involved, potential crimes, and relevant digital evidence. Identify the core investigative questions that will guide the forensic process and shape the scope of subsequent tasks.
@@ -23,7 +23,7 @@ Questions reflect the critical forensic objectives for the case.
 
 Questions align with the information provided in the case brief and support building the investigation scope.
 
-DF | Issue 2 – Identify All Provided Evidence Sources / Mark Which Are In Scope
+## DF | Issue 2 – Identify All Provided Evidence Sources / Mark Which Are In Scope
 Summary
 
 Catalog all evidence sources provided for the forensic case (disk images, memory dumps, logs, PCAPs, documents, etc.) and determine which sources are relevant (in scope) for the investigation.
@@ -48,7 +48,7 @@ Each evidence source is labeled with type, filename, and scope status.
 
 All scope decisions align logically with the case requirements and investigative goals.
 
-DF | Issue 3 – Draft a Scope Statement
+## DF | Issue 3 – Draft a Scope Statement
 Summary
 
 Develop a formal scope statement that defines what the investigation will cover, what evidence will be examined, and what questions will be answered. This provides statement structure and prevents overreach during forensic analysis.
@@ -73,7 +73,7 @@ Statement aligns with evidence availability, case brief, and investigative quest
 
 Provides sufficient clarity for all team members to follow.
 
-DF | Issue 4 – Create a Chain-of-Custody Template
+## DF | Issue 4 – Create a Chain-of-Custody Template
 Summary
 
 Create a reusable chain-of-custody (CoC) form to document the handling, transfer, and storage of all forensic evidence throughout the investigation.
@@ -96,7 +96,7 @@ Template includes all necessary documentation fields for legal and procedural co
 
 Format is clear, readable, and ready for immediate use in the investigation.
 
-DF | Issue 5 – Organize the Documents and Put Them in an Organized Manner
+## DF | Issue 5 – Organize the Documents and Put Them in an Organized Manner
 Summary
 
 Create an organized and navigable structure for all case documentation, evidence notes, processed outputs, and templates to ensure the project remains clear and accessible.
@@ -123,7 +123,7 @@ Wiki or README includes a file-structure overview.
 
 No duplicate or misplaced documentation remains.
 
-DF | Issue 6 – Find the Malware Packet We Want to Use
+## DF | Issue 6 – Find the Malware Packet We Want to Use
 Summary
 
 Identify and confirm the correct malware-related packet capture (PCAP) or evidence file required for the forensic portion of the case involving network traffic or malicious activity.
@@ -148,7 +148,7 @@ All relevant metadata (size, hash, timestamp) is documented.
 
 The chosen file aligns with the forensic objectives and case timeline.
 
-DF | Issue 7 – Gather Proper Documentation Regarding Incident Scope
+## DF | Issue 7 – Gather Proper Documentation Regarding Incident Scope
 Summary
 
 Collect all documentation required to support the stated incident scope, including policies, timelines, evidence references, system descriptions, and investigative objectives.
