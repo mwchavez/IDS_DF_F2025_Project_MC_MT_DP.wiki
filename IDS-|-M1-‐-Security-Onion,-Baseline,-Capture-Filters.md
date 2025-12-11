@@ -1,7 +1,6 @@
 ## Issue: IDS-1 – Create Security Onion VM/host with required OS, RAM, and disk 
 
-Summary
-
+Summary: 
 Create a Security Onion VM/host in VMware with the required resources, complete the installer, and ensure the system is ready to act as an IDS sensor. 
 
 Work performed 
@@ -30,7 +29,7 @@ Acceptance criteria
 
 ## Issue: IDS-2 – Configure network interface(s) to see mirrored/tapped lab traffic 
 
-Summary 
+Summary: 
 Configure Security Onion sensor to monitor a dedicated lab network and verify it can see traffic from a test VM. 
 
 Work performed 
@@ -58,7 +57,7 @@ Acceptance criteria
 
 ## Issue: IDS-3 – Verify packet capture with a simple test (ping, curl) and confirm packets appear in SO 
 
-Summary 
+Summary: 
 Generate simple test traffic in the lab and verify it is captured and processed by Security Onion (Zeek + Suricata). 
 
 Work performed 
@@ -98,7 +97,7 @@ Acceptance criteria
 
 ## Issue: IDS-4 – Capture 10–15 minutes of normal lab traffic during “quiet” time 
 
-Summary 
+Summary: 
 Capture a 10–15 minute baseline of normal lab traffic during a relatively quiet period and save it for later analysis. 
 
 Work performed 
@@ -129,7 +128,7 @@ Acceptance criteria
 
 ## Issue: IDS-5 – Summarize top talkers, ports, and protocols from baseline capture 
 
-Summary 
+Summary: 
 Analyze the baseline capture to identify top source/destination IPs, ports, and protocols, and record the findings. 
 
 Work performed 
@@ -164,7 +163,7 @@ Acceptance criteria
 
 ## Issue: IDS-6 – Write a one-page baseline doc (“what normal looks like”) and store it in the repo/Wiki 
 
-Summary 
+Summary: 
 Create a one-page narrative baseline document that explains what “normal” lab traffic looks like, using data from the baseline capture and summary. 
 
 Work performed 
@@ -199,7 +198,7 @@ Acceptance criteria
 
 ## Issue: IDS-7 – Draft initial capture filters (e.g., target subnets, exclude noisy broadcast ranges) 
 
-Summary 
+Summary: 
 Create an initial set of capture filters to focus on relevant lab traffic while excluding obvious noise, based on the established baseline. 
 
 Work performed 
@@ -232,7 +231,7 @@ Acceptance criteria
 
 ## Issue: IDS-8 – Test each filter and ensure important traffic is still captured 
 
-Summary 
+Summary: 
 Validate each draft capture filter to confirm that it still captures important lab traffic while successfully excluding targeted noise. 
 
 Work performed 
@@ -265,7 +264,7 @@ Acceptance criteria
 
 ## Issue: IDS-9 – Document final capture filters, where they are configured, and how to change them 
 
-Summary 
+Summary: 
 Finalize the capture filter set and document where filters are configured (both on the CLI and in Security Onion) and how to safely modify them. 
 
 Work performed 
