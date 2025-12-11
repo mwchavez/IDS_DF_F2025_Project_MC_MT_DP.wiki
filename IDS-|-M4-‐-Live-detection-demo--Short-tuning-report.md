@@ -31,6 +31,10 @@ Acceptance criteria
 
     Scenario description is stored in the repo/Wiki and referenced by the showcase materials.
 
+
+<img width="1913" height="861" alt="hunt-initial-logs" src="https://github.com/user-attachments/assets/3e95630c-7f11-48d7-a6c1-c385a1af71c6" />
+
+
 ## Issue: IDS-26 – Rehearse showcase flow using captured data and runbook
 
 Summary: 
@@ -141,6 +145,9 @@ Acceptance criteria
     At least one example true positive and one example false positive are documented.
 
     Metrics are stored in the repo/Wiki and referenced by the tuning report and slides.
+
+<img width="1460" height="720" alt="Alerts from Malicious PCAP" src="https://github.com/user-attachments/assets/463b9acc-d621-424e-97d9-249a18b0dff3" />
+
 
 ## Issue: IDS-29 – Write 2–3 page tuning summary (what was adjusted, why, and what changed)
 
