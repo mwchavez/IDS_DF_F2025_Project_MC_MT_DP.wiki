@@ -107,6 +107,13 @@ Acceptance criteria
 
     Screenshots/log samples of one alert per scenario are stored in the repo/Wiki.
 
+<img width="1915" height="965" alt="M2_port_scan" src="https://github.com/user-attachments/assets/38824d25-ee6c-4693-b11c-1f51d85dae88" />
+
+<img width="1915" height="965" alt="ssh_brutescan" src="https://github.com/user-attachments/assets/9de57222-5a40-460d-aa43-88d168e7f50c" />
+
+<img width="1915" height="965" alt="HTTP_Attack" src="https://github.com/user-attachments/assets/98d14495-4cbd-48fd-8f3e-82dd4ab96b0e" />
+
+
 ## Issue: IDS-13 – Enable Zeek in Security Onion for core protocols (conn, DNS, HTTP, SSL/TLS)
 
 Summary: 
