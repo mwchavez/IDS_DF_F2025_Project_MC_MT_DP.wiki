@@ -1,6 +1,6 @@
 ## Issue: IDS-25 – Design attack scenario plan for showcase (no live traffic)
 
-Summary
+Summary: 
 Originally, this issue required designing a short attack script for a live demo. Because live traffic cannot be sent through Security Onion on the presentation network, the scope was changed to designing a conceptual attack plan that ties together the existing captures, alerts, and logs used in the showcase.
 
 Work performed
@@ -33,7 +33,7 @@ Acceptance criteria
 
 ## Issue: IDS-26 – Rehearse showcase flow using captured data and runbook
 
-Summary
+Summary: 
 Original intent was to rehearse a live demo (run attack, show alert, pivot in Zeek). With no live traffic allowed, this issue covers rehearsing the showcase flow using saved alerts, Zeek logs, and the hunt runbook.
 
 Work performed
@@ -72,7 +72,7 @@ Acceptance criteria
 
 ## Issue: IDS-27 – Create demo slides (architecture, rule pack, tuning summary, screenshots)
 
-Summary
+Summary: 
 Build a compact slide deck that visually explains the IDS lab architecture, Suricata rule pack, tuning results, and example alerts/logs used in the showcase.
 
 Work performed
@@ -105,7 +105,7 @@ Acceptance criteria
 
 ## Issue: IDS-28 – Collect final metrics (alerts per day, top rules, example true/false positives)
 
-Summary
+Summary: 
 Gather final detection and tuning metrics from Security Onion to show how the IDS behaves after configuration and tuning (alert volume, top rules, and examples of true vs. false positives).
 
 Work performed
@@ -144,7 +144,7 @@ Acceptance criteria
 
 ## Issue: IDS-29 – Write 2–3 page tuning summary (what was adjusted, why, and what changed)
 
-Summary
+Summary: 
 Produce a 2–3 page written report that explains the tuning work: which rules were changed, the reasoning behind each change, and the impact on metrics and analyst workload.
 
 Work performed
