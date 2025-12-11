@@ -1,6 +1,6 @@
 ## Issue: IDS-10 – Identify lab attack scenarios and map existing Suricata rules
 
-Summary
+Summary: 
 Identify a small set of repeatable lab attack scenarios (port scan, brute force, HTTP attack, etc.) and map each scenario to at least one existing Suricata rule/signature that should fire.
 
 Work performed
@@ -35,7 +35,7 @@ Acceptance criteria
 
 ## Issue: IDS-11 – Enable/disable or adjust Suricata rules to create a focused “lab rule pack”
 
-Summary
+Summary: 
 Tune the Suricata ruleset so that a focused subset (“lab rule pack”) is enabled for the chosen lab scenarios, while unnecessary/noisy signatures are disabled.
 
 Work performed
@@ -72,7 +72,7 @@ Acceptance criteria
 
 ## Issue: IDS-12 – Trigger each scenario once and confirm at least one relevant alert per scenario
 
-Summary
+Summary: 
 Execute each defined lab attack scenario and verify that at least one Suricata alert from the lab rule pack fires per scenario.
 
 Work performed
@@ -109,7 +109,7 @@ Acceptance criteria
 
 ## Issue: IDS-13 – Enable Zeek in Security Onion for core protocols (conn, DNS, HTTP, SSL/TLS)
 
-Summary
+Summary: 
 Ensure Zeek is enabled and configured in Security Onion so that core protocol logs (conn.log, dns.log, http.log, ssl/tls.log) are being produced from lab traffic.
 
 Work performed
@@ -142,7 +142,7 @@ Acceptance criteria
 
 ## Issue: IDS-14 – Generate sample HTTP, DNS, and TLS traffic and confirm logs exist for each
 
-Summary
+Summary: 
 Create sample HTTP, DNS, and TLS traffic from the lab host(s) and verify that corresponding Zeek logs (http.log, dns.log, ssl/tls.log) contain entries for that traffic.
 
 Work performed
@@ -179,7 +179,7 @@ Acceptance criteria
 
 ## Issue: IDS-15 – Create a quick reference doc explaining which Zeek logs to check for common alert types
 
-Summary
+Summary: 
 Produce a short reference document mapping common Suricata alert types or investigation questions to the relevant Zeek logs (conn, dns, http, ssl/tls, etc.).
 
 Work performed
@@ -218,7 +218,7 @@ Acceptance criteria
 
 ## Issue: IDS-16 – Draft a validation checklist for IDS M2
 
-Summary
+Summary: 
 Create a practical validation checklist that walks through verifying Suricata alerts and Zeek logs for the lab scenarios end-to-end.
 
 Work performed
@@ -257,7 +257,7 @@ Acceptance criteria
 
 ## Issue: IDS-17 – Run through the checklist on a fresh day and fix any missing steps or screenshots
 
-Summary
+Summary: 
 Execute the M2 validation checklist from start to finish on a fresh day and refine it based on what actually happens (missing steps, unclear instructions, missing evidence).
 
 Work performed
@@ -288,7 +288,7 @@ Acceptance criteria
 
 ## Issue: IDS-18 – Store the checklist in the project repo and link it in the main README
 
-Summary
+Summary: 
 Finalize the validation checklist as an official project artifact by storing it in the repo and linking it prominently from the main README.
 
 Work performed
