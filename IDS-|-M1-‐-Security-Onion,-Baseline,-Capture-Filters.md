@@ -53,7 +53,8 @@ Acceptance criteria
 
     Test host on the same lab network can generate traffic that appears on bond0 in tcpdump. 
 
- 
+<img width="1107" height="487" alt="bond0proof" src="https://github.com/user-attachments/assets/21bf34fb-f90c-47cd-bb4d-598217727262" />
+
 
 ## Issue: IDS-3 – Verify packet capture with a simple test (ping, curl) and confirm packets appear in SO 
 
@@ -94,6 +95,9 @@ Acceptance criteria
     Screenshots captured and stored in repo/Wiki for documentation. 
 
  
+![tcpdump proof](https://github.com/user-attachments/assets/512afd63-5c74-4006-abe0-84f0ca2fd629)
+
+
 
 ## Issue: IDS-4 – Capture 10–15 minutes of normal lab traffic during “quiet” time 
 
