@@ -24,6 +24,9 @@ Acceptance Criteria
     Major protocols are enumerated and described.
 
     Observations provide useful context for identifying suspicious activity in later tasks.
+PCAP FILE IN WIRESHARK (NON FILTERED)
+<img width="1912" height="976" alt="Screenshot 2025-12-11 191939" src="https://github.com/user-attachments/assets/5695dec0-0fbb-47c9-8ffa-4429110a93a8" />
+
 
 ## DF | Issue 11 – Use “Follow TCP Stream” to Reconstruct 2–3 Conversations
 Summary
@@ -77,7 +80,10 @@ Acceptance Criteria
 
     Screenshots are stored in an organized location with consistent filenames.
 
-    Notes/screenshots are suitable for use in a final forensic report or class presentation.
+    Notes/screenshots are suitable for use in a final forensic report or class presentation. 
+PCAP (FILTERED)
+
+<img width="1920" height="811" alt="Screenshot 2025-12-11 192331" src="https://github.com/user-attachments/assets/615823cb-9db0-4f31-a689-c04a822935c6" />
 
 ## DF | Issue 16 – Note Key Timestamps for Suspicious Events
 Summary
@@ -105,6 +111,9 @@ Acceptance Criteria
     Timestamps are formatted and recorded consistently.
 
     Collected timestamps directly support timeline construction and event interpretation.
+TIMESTAMP HIGHLIGHTED:
+<img width="1920" height="1020" alt="Screenshot 2025-12-11 192331" src="https://github.com/user-attachments/assets/725f8976-731e-4ea1-b21f-e258a40e0ceb" />
+
 
 ## DF | Issue 18 – Highlight Three “Anchor Events” in the Timeline for Presentation Reference
 Summary
@@ -140,3 +149,5 @@ Acceptance Criteria
     Anchor events integrate logically into the overall timeline.
 
     Events are presentation-ready for storytelling and analysis.
+Example of Highlighted events, with normal traffic: 
+<img width="1920" height="1020" alt="Screenshot 2025-12-11 193119" src="https://github.com/user-attachments/assets/6b53d1d4-88a5-4500-b97a-1524fed31820" />
