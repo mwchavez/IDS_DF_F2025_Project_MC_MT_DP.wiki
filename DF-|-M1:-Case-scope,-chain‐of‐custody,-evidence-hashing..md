@@ -77,6 +77,8 @@ Acceptance Criteria
 Summary
 
 Create a reusable chain-of-custody (CoC) form to document the handling, transfer, and storage of all forensic evidence throughout the investigation.
+Template used below:
+<img width="1224" height="645" alt="COC" src="https://github.com/user-attachments/assets/297f41a2-9ce1-4eee-8f98-4162b3291927" />
 
 Work Performed
 
